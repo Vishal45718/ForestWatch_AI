@@ -1,0 +1,145 @@
+{
+  "dataset": {
+    "dataset_root": "data/eurosat_rgb/eurosat/2750",
+    "class_count": 10,
+    "image_count": 27000,
+    "verified": true
+  },
+  "seed": 42,
+  "dataset_root": "data/eurosat_rgb/eurosat/2750",
+  "split_sizes": {
+    "train": 21600,
+    "validation": 2700,
+    "test": 2700
+  },
+  "stage1": {
+    "checkpoint": "eurosat_resnet50_best.pth",
+    "best_validation_accuracy": 0.9440740740740741
+  },
+  "best_validation_accuracy": 0.9440740740740741,
+  "stage2": {
+    "checkpoint": "eurosat_finetuned_best.pth",
+    "best_validation_accuracy": 0.9818518518518519
+  },
+  "best_finetuned_validation_accuracy": 0.9818518518518519,
+  "test": {
+    "checkpoint": "eurosat_finetuned_best.pth",
+    "per_class": {
+      "AnnualCrop": {
+        "precision": 0.9671052631578947,
+        "recall": 0.98,
+        "f1": 0.9735099337748344
+      },
+      "Forest": {
+        "precision": 0.9932203389830508,
+        "recall": 0.9865319865319865,
+        "f1": 0.9898648648648649
+      },
+      "HerbaceousVegetation": {
+        "precision": 0.9768211920529801,
+        "recall": 0.9768211920529801,
+        "f1": 0.9768211920529801
+      },
+      "Highway": {
+        "precision": 0.9847908745247148,
+        "recall": 0.9628252788104089,
+        "f1": 0.9736842105263158
+      },
+      "Industrial": {
+        "precision": 0.9921568627450981,
+        "recall": 0.9844357976653697,
+        "f1": 0.98828125
+      },
+      "Pasture": {
+        "precision": 0.9635416666666666,
+        "recall": 0.9893048128342246,
+        "f1": 0.9762532981530343
+      },
+      "PermanentCrop": {
+        "precision": 0.9612403100775194,
+        "recall": 0.9763779527559056,
+        "f1": 0.96875
+      },
+      "Residential": {
+        "precision": 0.9904458598726115,
+        "recall": 0.9904458598726115,
+        "f1": 0.9904458598726115
+      },
+      "River": {
+        "precision": 0.9755102040816327,
+        "recall": 0.9755102040816327,
+        "f1": 0.9755102040816327
+      },
+      "SeaLake": {
+        "precision": 0.9926470588235294,
+        "recall": 0.9818181818181818,
+        "f1": 0.9872029250457038
+      }
+    },
+    "accuracy": 0.9803703703703703,
+    "macro_avg": {
+      "precision": 0.9797479630985698,
+      "recall": 0.9804071266423302,
+      "f1-score": 0.9800323738371978,
+      "support": 2700.0
+    },
+    "weighted_avg": {
+      "precision": 0.9804912408151112,
+      "recall": 0.9803703703703703,
+      "f1-score": 0.9803906851929927,
+      "support": 2700.0
+    }
+  },
+  "test_per_class_precision_recall_f1": {
+    "AnnualCrop": {
+      "precision": 0.9671052631578947,
+      "recall": 0.98,
+      "f1": 0.9735099337748344
+    },
+    "Forest": {
+      "precision": 0.9932203389830508,
+      "recall": 0.9865319865319865,
+      "f1": 0.9898648648648649
+    },
+    "HerbaceousVegetation": {
+      "precision": 0.9768211920529801,
+      "recall": 0.9768211920529801,
+      "f1": 0.9768211920529801
+    },
+    "Highway": {
+      "precision": 0.9847908745247148,
+      "recall": 0.9628252788104089,
+      "f1": 0.9736842105263158
+    },
+    "Industrial": {
+      "precision": 0.9921568627450981,
+      "recall": 0.9844357976653697,
+      "f1": 0.98828125
+    },
+    "Pasture": {
+      "precision": 0.9635416666666666,
+      "recall": 0.9893048128342246,
+      "f1": 0.9762532981530343
+    },
+    "PermanentCrop": {
+      "precision": 0.9612403100775194,
+      "recall": 0.9763779527559056,
+      "f1": 0.96875
+    },
+    "Residential": {
+      "precision": 0.9904458598726115,
+      "recall": 0.9904458598726115,
+      "f1": 0.9904458598726115
+    },
+    "River": {
+      "precision": 0.9755102040816327,
+      "recall": 0.9755102040816327,
+      "f1": 0.9755102040816327
+    },
+    "SeaLake": {
+      "precision": 0.9926470588235294,
+      "recall": 0.9818181818181818,
+      "f1": 0.9872029250457038
+    }
+  }
+}
