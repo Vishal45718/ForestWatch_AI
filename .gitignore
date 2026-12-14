@@ -16,3 +16,13 @@ secrets/
 *.h5
 *.pkl
 *.joblib
+
+# Datasets
+archive/
+
+# Model weights
+*.pth
+*.pt
+
+# Training checkpoints
+checkpoints/
