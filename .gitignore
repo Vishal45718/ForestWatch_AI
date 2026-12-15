@@ -26,3 +26,6 @@ archive/
 
 # Training checkpoints
 checkpoints/
+
+# Local aligned reference raster
+gfw_real_reference.tif

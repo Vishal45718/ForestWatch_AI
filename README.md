@@ -98,6 +98,23 @@ saves `deforestation_comparison.png`; and adds GFW precision, recall, and IoU
 to `metrics.json`. The figure shows both dates, a model deforestation overlay,
 and a color-coded agreement map (green TP, red FP, blue FN, gray TN).
 
+## Results & Validation
+
+| Evaluation | Results |
+| --- | --- |
+| EuroSAT Stage 1, frozen backbone | 94.41% validation accuracy |
+| EuroSAT Stage 2, full fine-tuning | 98.19% validation accuracy |
+| EuroSAT held-out test split | Approximately 0.98 overall F1 |
+| Sentinel-2 change detection, 2019–2024 | 2 Forest → Residential patches; 81.92 ha total |
+| Hansen GFC-2024-v1.12 validation | Precision 1.00; recall 0.0377; F1 0.0727 |
+
+The GFW comparison uses patch-level validation. Its perfect precision and low
+recall reflect the patch-granularity trade-off: the detected patches match the
+major clearing hotspots, while smaller or partial-patch tree losses are often
+missed. See [`changes.csv`](changes.csv), [`changes.json`](changes.json), and
+[`gfw_validation.png`](gfw_validation.png) for the reported detections and
+validation visualization.
+
 All commands accept `--seed` (default `42`) and `--metrics` to select the
 structured metrics JSON path. Paths are supplied by command-line arguments;
 output paths default to filenames in the current working directory.
