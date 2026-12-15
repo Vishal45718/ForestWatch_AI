@@ -1,0 +1,394 @@
+[
+  {
+    "row": 0,
+    "col": 0,
+    "class_time_a": "SeaLake",
+    "class_time_b": "Residential",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 0,
+    "col": 64,
+    "class_time_a": "SeaLake",
+    "class_time_b": "Residential",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 0,
+    "col": 128,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 0,
+    "col": 192,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 0,
+    "col": 256,
+    "class_time_a": "SeaLake",
+    "class_time_b": "Residential",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 0,
+    "col": 320,
+    "class_time_a": "SeaLake",
+    "class_time_b": "Residential",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 0,
+    "col": 384,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 0,
+    "col": 448,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 64,
+    "col": 0,
+    "class_time_a": "AnnualCrop",
+    "class_time_b": "Residential",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 64,
+    "col": 64,
+    "class_time_a": "SeaLake",
+    "class_time_b": "PermanentCrop",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 64,
+    "col": 128,
+    "class_time_a": "SeaLake",
+    "class_time_b": "PermanentCrop",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 64,
+    "col": 192,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 64,
+    "col": 320,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 64,
+    "col": 384,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 64,
+    "col": 448,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 128,
+    "col": 0,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 128,
+    "col": 64,
+    "class_time_a": "SeaLake",
+    "class_time_b": "PermanentCrop",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 128,
+    "col": 128,
+    "class_time_a": "AnnualCrop",
+    "class_time_b": "Residential",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 128,
+    "col": 192,
+    "class_time_a": "SeaLake",
+    "class_time_b": "AnnualCrop",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 128,
+    "col": 256,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 128,
+    "col": 320,
+    "class_time_a": "AnnualCrop",
+    "class_time_b": "PermanentCrop",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 128,
+    "col": 384,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 128,
+    "col": 448,
+    "class_time_a": "SeaLake",
+    "class_time_b": "Residential",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 192,
+    "col": 0,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 192,
+    "col": 64,
+    "class_time_a": "AnnualCrop",
+    "class_time_b": "SeaLake",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 192,
+    "col": 192,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 192,
+    "col": 256,
+    "class_time_a": "SeaLake",
+    "class_time_b": "Pasture",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 192,
+    "col": 320,
+    "class_time_a": "AnnualCrop",
+    "class_time_b": "River",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 192,
+    "col": 384,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 192,
+    "col": 448,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 256,
+    "col": 64,
+    "class_time_a": "SeaLake",
+    "class_time_b": "Pasture",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 256,
+    "col": 128,
+    "class_time_a": "SeaLake",
+    "class_time_b": "Pasture",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 256,
+    "col": 192,
+    "class_time_a": "SeaLake",
+    "class_time_b": "Pasture",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 256,
+    "col": 256,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 256,
+    "col": 384,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 320,
+    "col": 0,
+    "class_time_a": "AnnualCrop",
+    "class_time_b": "PermanentCrop",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 320,
+    "col": 64,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 320,
+    "col": 128,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 320,
+    "col": 192,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 320,
+    "col": 256,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 320,
+    "col": 448,
+    "class_time_a": "SeaLake",
+    "class_time_b": "Pasture",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 384,
+    "col": 0,
+    "class_time_a": "AnnualCrop",
+    "class_time_b": "PermanentCrop",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 384,
+    "col": 64,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 384,
+    "col": 128,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 384,
+    "col": 192,
+    "class_time_a": "SeaLake",
+    "class_time_b": "Residential",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 384,
+    "col": 320,
+    "class_time_a": "AnnualCrop",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 384,
+    "col": 384,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 384,
+    "col": 448,
+    "class_time_a": "SeaLake",
+    "class_time_b": "AnnualCrop",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 448,
+    "col": 0,
+    "class_time_a": "AnnualCrop",
+    "class_time_b": "PermanentCrop",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 448,
+    "col": 64,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 448,
+    "col": 128,
+    "class_time_a": "AnnualCrop",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 448,
+    "col": 192,
+    "class_time_a": "SeaLake",
+    "class_time_b": "Residential",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 448,
+    "col": 256,
+    "class_time_a": "SeaLake",
+    "class_time_b": "HerbaceousVegetation",
+    "forest_to_non_forest": false
+  },
+  {
+    "row": 448,
+    "col": 320,
+    "class_time_a": "Forest",
+    "class_time_b": "Residential",
+    "forest_to_non_forest": true
+  },
+  {
+    "row": 448,
+    "col": 384,
+    "class_time_a": "Forest",
+    "class_time_b": "Residential",
+    "forest_to_non_forest": true
+  },
+  {
+    "row": 448,
+    "col": 448,
+    "class_time_a": "SeaLake",
+    "class_time_b": "Residential",
+    "forest_to_non_forest": false
+  }
+]
